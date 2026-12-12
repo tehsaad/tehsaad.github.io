@@ -1,5 +1,5 @@
 {
-  "publicationId": 26,
+  "publicationId": 42,
   "projects": [
     {
       "id": "13915cd0-8393-47d5-9c14-a4ae34850539",
@@ -734,11 +734,103 @@
           "caption": "Actual output of the program"
         }
       ]
+    },
+    {
+      "id": "adb98f1b-7311-4f8d-ba5b-f417c369f620",
+      "_v": 2,
+      "slug": "taraqqi-e-niswan",
+      "name": "Taraqqi-e-Niswan",
+      "featured": true,
+      "category": "Full-Stack · Social Impact",
+      "status": "deployed",
+      "yearLabel": "Dec 2026",
+      "tagline": "Urdu-first job and wage tracking for home-based women workers in Pakistan. Built with Team Credimus at the Softcom '27 Hackathon, Inclusion and Accessibility track.",
+      "problem": "Home-based and daily-wage workers face delayed wages, deductions by middlemen and non-payment. Job and payment apps assume a bank account, fluent reading, a personal phone and English.",
+      "built": "An Expo / React Native app deployed to the web, on Supabase (Auth, Postgres with row-level security, Deno Edge Functions). A business posts a job with an agreed wage, a worker accepts it, and both follow funding, completion and release in an Urdu, right-to-left interface with voice input and WhatsApp alerts.",
+      "notes": [
+        "Urdu-first RTL interface, with English and draft Punjabi, Sindhi, Pashto and Balochi translations",
+        "Mobile number and six-digit PIN sign-in; PIN and CNIC fields never accept microphone input",
+        "Row-level security, verified phone binding, expiring one-time PINs and encrypted CNIC storage",
+        "Demo mode with a role-switching bar, no sign-up needed"
+      ],
+      "extra": "",
+      "limits": "Payments are simulated: no real money moves. The cash-out screens were not finished before submission, and accessibility has not been independently tested.",
+      "sourceNote": "",
+      "hasTests": false,
+      "codeFile": "",
+      "codeLanguage": "",
+      "codeSource": "",
+      "links": [
+        {
+          "label": "Live Demo",
+          "url": "https://taraqqi-e-niswan.vercel.app",
+          "internal": false
+        },
+        {
+          "label": "Demo Video",
+          "url": "https://www.youtube.com/watch?v=StHn2_IFDmU",
+          "internal": false
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/tehsaad/Tarkeeia-Niswan",
+          "internal": false
+        }
+      ],
+      "stack": [
+        "TypeScript",
+        "React Native",
+        "Expo",
+        "Supabase",
+        "PostgreSQL",
+        "Vercel"
+      ],
+      "media": []
+    },
+    {
+      "id": "47ec499b-039a-4d3c-a810-7ade00029cb9",
+      "_v": 2,
+      "slug": "seecs-sports-gala",
+      "name": "SEECS Sports Gala",
+      "featured": false,
+      "category": "Front-End · Events",
+      "status": "completed",
+      "yearLabel": "Nov 2026",
+      "tagline": "The registration website for the SEECS Sports Gala, where I worked as the front-end developer.",
+      "problem": "Team registrations, fee payments and event updates for the gala were handled by hand across forms and chats.",
+      "built": "A Next.js site on Vercel with Supabase for data, Google sign-in for organizers and a private bucket for payment proofs. Organizers review applications and manage batch reps, media, sponsors, fees and registration windows from an admin area; fixtures and results link to Sportron.",
+      "notes": [
+        "Registration forms stay closed until the fee and account details are filled in",
+        "Payment proofs live in a private storage bucket that only organizers can open",
+        "Handover notes for the next organizing team: data retention, storage limits and account transfer"
+      ],
+      "extra": "",
+      "limits": "",
+      "sourceNote": "",
+      "hasTests": false,
+      "codeFile": "",
+      "codeLanguage": "",
+      "codeSource": "",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/tehsaad/SEECS-Sports-Gala",
+          "internal": false
+        }
+      ],
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Supabase",
+        "GSAP",
+        "Vercel"
+      ],
+      "media": []
     }
   ],
   "profile": {
     "id": "d515e4f9-cf1f-463a-9470-e7d77e391d87",
-    "_v": 1,
+    "_v": 3,
     "name": "Saad Rizwan",
     "handle": "TehSaad",
     "headline": "CS Undergraduate · NUST SEECS",
@@ -755,7 +847,12 @@
       {
         "kind": "linkedin",
         "label": "LinkedIn",
-        "url": "https://www.linkedin.com/in/saad-rizwan-336b8b3ba/"
+        "url": "https://www.linkedin.com/in/tehsaad/"
+      },
+      {
+        "kind": "website",
+        "label": "Design",
+        "url": "https://tehsaadm.me"
       }
     ],
     "portrait": {
@@ -845,6 +942,20 @@
         "Docker (dev setup)"
       ],
       "evidence": "CI on ShopFlow, PharmaPro and DayBreak"
+    },
+    {
+      "id": "abf5f89f-2bca-41bd-a7b7-c4558414a4b5",
+      "_v": 2,
+      "domain": "Testing & QA",
+      "items": [
+        "Playwright",
+        "Vitest",
+        "pytest",
+        "Postman (API testing)",
+        "Cypress (learning)",
+        "Selenium (learning)"
+      ],
+      "evidence": "Playwright suites on this site, NUST Orbit and CodeBaseGPT · practice in the testing-automation repo"
     }
   ],
   "principles": [
@@ -876,12 +987,27 @@
   "journey": [
     {
       "id": "4a2f95f5-c02e-4fac-afb1-e8e2c9c4c549",
-      "_v": 2,
+      "_v": 3,
       "yearLabel": "2026",
       "kind": "current",
       "label": "YEAR 1 · SO FAR",
       "heading": "Foundations, then real builds",
       "entries": [
+        {
+          "dateLabel": "Dec 2026",
+          "title": "Backend Intern at RoadGauge AI",
+          "body": "Joined [RoadGauge AI](https://roadgauge.ai/), which measures road condition from car-mounted camera video, as a backend intern. Alongside it, learning test automation with Playwright, Cypress, Selenium and Postman."
+        },
+        {
+          "dateLabel": "Dec 2026",
+          "title": "Taraqqi-e-Niswan at Softcom '27",
+          "body": "An Urdu-first job and wage-tracking app for home-based women workers, built with Team Credimus in the Inclusion and Accessibility track."
+        },
+        {
+          "dateLabel": "Nov 2026",
+          "title": "SEECS Sports Gala",
+          "body": "Front-end developer for the Sports Gala registration site: applications, payment proofs and an organizer dashboard."
+        },
         {
           "dateLabel": "Oct 2026",
           "title": "CodeBaseGPT, Orbit & Hamqadam",
@@ -931,12 +1057,17 @@
     },
     {
       "id": "dfd82a6a-afd3-41fb-b5d9-980816d48534",
-      "_v": 1,
+      "_v": 2,
       "yearLabel": "2027",
       "kind": "planned",
       "label": "NEXT · PLANNED",
       "heading": "Planned direction",
       "entries": [
+        {
+          "dateLabel": "",
+          "title": "Test automation, end to end",
+          "body": "Building out the testing-automation repo: Playwright and Cypress UI suites, Selenium, and Postman API collections run in CI."
+        },
         {
           "dateLabel": "",
           "title": "Data structures & algorithms",
