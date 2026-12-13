@@ -56,6 +56,9 @@ body::after { content: ""; position: fixed; inset: 0; z-index: 60; pointer-event
 .letters { display: inline-block; }
 .letter { display: inline-block; will-change: transform; }
 .hero-foot { display: flex; justify-content: space-between; gap: 20px; align-items: end; font-weight: 500; }
+.hero-foot-copy { display: flex; flex-direction: column; gap: 12px; max-width: 34ch; }
+.hero-tagline { font: 700 clamp(22px, 3vw, 40px)/1.05 var(--display); letter-spacing: -0.02em; }
+.hero-tagline em { color: var(--signal); font-style: normal; }
 .scroll-cue { font: 500 13px var(--mono); text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; }
 
 /* The narrow layout has no pinned deck, so the hero shots sit behind the title. */

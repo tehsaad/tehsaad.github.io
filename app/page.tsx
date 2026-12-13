@@ -1,6 +1,6 @@
 /* eslint-disable @next/next/no-img-element -- static export: images are pre-sized WebP files */
 import { Motion } from "@/components/Motion";
-import { imageSrc, journey, linkHref, plain, principles, profile, projects, site, skills, STATUS_LABELS, type Project } from "@/data/site";
+import { homeCopy, imageSrc, journey, linkHref, plain, principles, profile, projects, site, skills, STATUS_LABELS, type Project } from "@/data/site";
 
 const featured = projects.filter((p) => p.featured);
 const smaller = projects.filter((p) => !p.featured);
@@ -13,6 +13,15 @@ const MANIFESTO = "Computer Science undergraduate at NUST SEECS, Islamabad, buil
 const TECHNOLOGIES = [...new Set(projects.flatMap((p) => p.stack))];
 const TICKER = TECHNOLOGIES.slice(0, 22);
 const CARD_THEMES = ["vermilion", "cobalt", "citron", "jade", "bone", "violet", "rose", "night"];
+
+/** Renders CMS hero copy, turning `==x==` highlight marks into accented spans. */
+function Highlighted({ text }: { text: string }) {
+  return (
+    <>
+      {text.split(/==(.+?)==/g).map((part, i) => (i % 2 ? <em key={i}>{part}</em> : plain(part)))}
+    </>
+  );
+}
 
 function Letters({ text }: { text: string }) {
   return (
@@ -91,7 +100,14 @@ export default function Home() {
               </span>
             </h1>
             <div className="hero-foot" data-intro>
-              <p>{profile.availability}</p>
+              <div className="hero-foot-copy">
+                {homeCopy.introTitle && (
+                  <p className="hero-tagline">
+                    <Highlighted text={homeCopy.introTitle} />
+                  </p>
+                )}
+                <p>{profile.availability}</p>
+              </div>
               <a href="#work" className="scroll-cue">
                 Scroll<span aria-hidden="true"> ↓</span>
               </a>

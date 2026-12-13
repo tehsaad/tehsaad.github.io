@@ -1,6 +1,9 @@
 import portfolio from "./portfolio.json";
 
-export const { projects, profile, skills, principles, journey } = portfolio;
+export const { projects, profile, skills, principles, journey, pages } = portfolio;
+
+/** Page copy rows from the CMS (hero headline, section text). */
+export const homeCopy = pages.find((p) => p.pageKey === "home")!.fields;
 
 export type Project = (typeof projects)[number];
 
