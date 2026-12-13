@@ -1085,5 +1085,209 @@
         }
       ]
     }
+  ],
+  "pages": [
+    {
+      "id": "5e9e2b84-931e-4d17-8025-bb9b2411223b",
+      "_v": 4,
+      "pageKey": "home",
+      "fields": {
+        "introEyebrow": "Record No. 001 · Intro",
+        "introTitle": "I build backends, then I ==break them== on purpose.",
+        "introLede": "Backend intern at [RoadGauge AI](https://roadgauge.ai/), moving into QA and test automation with Playwright, Cypress, Selenium and Postman. CS undergraduate at **NUST SEECS**. Every project below links to code, tests or a live deployment you can check.",
+        "statLanguages": "C++ · Py · TS",
+        "statLanguagesLabel": "Languages in shipped work",
+        "statOpen": "Open",
+        "statOpenLabel": "to internships & research",
+        "workEyebrow": "Record No. 002 · Selected Work",
+        "workTitle": "Selected Work",
+        "workLede": "Software, AI and systems projects I've built — what problem each solves, what I engineered, and where you can see it.",
+        "alsoTitle": "Also built",
+        "alsoLede": "Smaller and supporting projects.",
+        "evidenceEyebrow": "",
+        "evidenceTitle": "I don't just say I build. You can inspect the work.",
+        "evidenceLede": "Open the repositories, run the tests, try the live app. A few repos (ShopFlow, JARVIS) are private for now — I'm happy to walk through the code on a call.",
+        "aboutEyebrow": "Record No. 003 · About",
+        "aboutTitle": "About",
+        "aboutP1": "I'm a Computer Science undergraduate at **NUST SEECS** and a **backend intern at [RoadGauge AI](https://roadgauge.ai/)**, building practical software across backend, AI and full-stack engineering.",
+        "aboutP2": "I like understanding how things work underneath the abstractions, and lately that means testing them: I'm moving into **QA and test automation** with Playwright, Cypress, Selenium and Postman.",
+        "factStudies": "BS Computer Science, NUST SEECS (Class of 2030)",
+        "factFocus": "Backend engineering, test automation (QA), AI-powered software",
+        "factOpenTo": "Internships, research, collaborations, hackathons",
+        "engineeringEyebrow": "Record No. 004 · Engineering",
+        "engineeringTitle": "Engineering",
+        "engineeringLede": "Skills grouped by domain — each one tied to the project where I actually used it.",
+        "principlesTitle": "How I build",
+        "principlesLede": "Principles, with the code that backs them.",
+        "labEyebrow": "Record No. 005 · AI Lab",
+        "labTitle": "AI Lab",
+        "labLede": "Experiments, implementations and systems I'm building while learning AI engineering — with built, studying and planned kept clearly apart.",
+        "journeyEyebrow": "Record No. 006 · Journey",
+        "journeyTitle": "Journey",
+        "journeyLede": "The latest dated milestones, taken from commit history.",
+        "academicsEyebrow": "Record No. 007 · Academics",
+        "academicsTitle": "NUST SEECS — BS Computer Science",
+        "academicsLede": "Class of 2030, Islamabad. Education provides the foundation; the projects above show what I do with it.",
+        "academicsYear1": "Programming fundamentals in C++, discrete structures, calculus",
+        "academicsAhead": "Data structures, OOP design, systems, then ML electives",
+        "contactEyebrow": "Record No. 008 · Contact",
+        "contactTitle": "Interested in building something together?",
+        "contactLede": "I'm open to **internships**, **research opportunities**, **engineering collaborations** and **hackathons**. Email is the fastest way to reach me."
+      }
+    },
+    {
+      "id": "a2931da0-87da-47a6-8dea-77857b582d20",
+      "_v": 1,
+      "pageKey": "work",
+      "fields": {
+        "heroEyebrow": "Record No. 002 · Selected Work",
+        "heroTitle": "Selected ==Work==",
+        "heroLede": "A collection of software, AI and systems projects I've built. For each: the problem, what I engineered, the stack, its honest status — and a link wherever there's something you can open.",
+        "stat3": "700+",
+        "stat3Label": "Automated tests & checks",
+        "stat4": "C++ · Py · TS",
+        "stat4Label": "Core languages",
+        "casesEyebrow": "Case Studies",
+        "casesTitle": "Major projects",
+        "casesLede": "Visuals are real: screenshots of the live site or the running app, or excerpts from the actual source.",
+        "moreEyebrow": "Also Built",
+        "moreTitle": "Smaller & supporting projects",
+        "ctaTitle": "Want the full walkthrough?",
+        "ctaLede": "Some repositories are private for now. I'm happy to share my screen and walk through any of these codebases."
+      }
+    },
+    {
+      "id": "844bce0d-5425-4f69-ba87-60a50df7deff",
+      "_v": 1,
+      "pageKey": "lab",
+      "fields": {
+        "heroEyebrow": "Record No. 005 · AI Lab",
+        "heroGreeting": "Built · Exploring · Next",
+        "heroTitle": "AI ==Lab==",
+        "heroLede": "Experiments, implementations and systems I'm building while learning AI engineering. What's shipped, what I'm studying and what's planned are kept clearly apart — nothing planned is claimed as known.",
+        "stat1": "3",
+        "stat1Label": "AI features shipped",
+        "stat2": "LLM · CV",
+        "stat2Label": "Areas with real builds",
+        "stat3": "Phase 1",
+        "stat3Label": "Current study focus",
+        "stat4": "PyTorch",
+        "stat4Label": "Next on the plan",
+        "gridEyebrow": "The Lab",
+        "gridTitle": "Built, exploring, next",
+        "gridLede": "\"Built\" links to working code in real projects. \"Exploring\" and \"Next\" are honest labels, not credentials.",
+        "roadmapEyebrow": "Roadmap · Planned",
+        "roadmapTitle": "Learning roadmap",
+        "roadmapLede": "The sequence I'm following to go from using models to understanding and training them. Only Phase 1 is in progress."
+      }
+    },
+    {
+      "id": "f2d0f84d-e94c-424e-954c-d84f5e748bbb",
+      "_v": 1,
+      "pageKey": "journey",
+      "fields": {
+        "heroEyebrow": "Record No. 006 · Journey",
+        "heroTitle": "The Path So\nFar & ==Ahead==",
+        "heroLede": "A dated record of what I've built since starting at NUST SEECS — dates come from commit history — followed by a clearly labelled look at what's planned next.",
+        "stat1": "2026",
+        "stat1Label": "Journey Started",
+        "stat2": "NUST",
+        "stat2Label": "SEECS Class of '30",
+        "stat3": "7",
+        "stat3Label": "Projects built in 2026",
+        "stat4": "Planned",
+        "stat4Label": "Marked, Not Claimed",
+        "timelineEyebrow": "Timeline",
+        "timelineTitle": "Milestones & Direction",
+        "timelineLede": "Shipped work first, then plans — shown as plans, not accomplishments."
+      }
+    },
+    {
+      "id": "42e88ceb-c13f-4e8b-ad84-049f3a3f24bf",
+      "_v": 1,
+      "pageKey": "university",
+      "fields": {
+        "heroEyebrow": "Record No. 007 · Academics",
+        "heroTitle": "NUST SEECS,\nClass of ==2030==",
+        "heroLede": "BS Computer Science at School of Electrical Engineering & Computer Science (SEECS), pursuing a rigorous degree grounded in computing fundamentals, systems, and artificial intelligence.",
+        "curriculumEyebrow": "Curriculum",
+        "curriculumTitle": "Academic Progression",
+        "curriculumLede": "A structured roadmap of core computing coursework, systems engineering, and technical specializations.",
+        "tracksEyebrow": "Tracks",
+        "tracksTitle": "Interlocking Disciplines",
+        "tracksLede": "The degree plan bridges theoretical computer science with hardware grounding and applied AI."
+      }
+    },
+    {
+      "id": "f43d441d-d38c-4163-b3d3-4ba7a09022ce",
+      "_v": 1,
+      "pageKey": "certificates",
+      "fields": {
+        "heroEyebrow": "Record No. 008 · Certificates",
+        "heroTitle": "Certifications & ==Earned== Credentials",
+        "heroLede": "A dedicated record for certificates as they're earned — course completions, workshops, and credentials worth keeping track of.",
+        "stat1Label": "ON RECORD YET",
+        "stat2": "∞",
+        "stat2Label": "ROOM TO GROW",
+        "stat3": "2026",
+        "stat3Label": "STARTED TRACKING",
+        "ledgerEyebrow": "Ledger",
+        "ledgerTitle": "Certificates",
+        "emptyTitle": "No certificates yet",
+        "emptyBody": "This section is ready to go the moment you have your first certificate — just duplicate a project card's markup here with the title, issuer, and date."
+      }
+    },
+    {
+      "id": "89eb3539-47f3-485c-b777-72b987a6204e",
+      "_v": 1,
+      "pageKey": "societies",
+      "fields": {
+        "heroEyebrow": "Record No. 009 · Societies",
+        "heroTitle": "Campus Engagement &\nTechnical ==Societies==",
+        "heroLede": "Collaborative involvement in computing communities, competitive programming circles, peer workshops, and technology symposiums at NUST SEECS.",
+        "stat1": "NUST",
+        "stat1Label": "SEECS Campus",
+        "stat2": "3+",
+        "stat2Label": "Active Clubs",
+        "stat3": "Events",
+        "stat3Label": "Hackathons & Sprints",
+        "stat4": "Collab",
+        "stat4Label": "Peer Mentorship",
+        "catalogEyebrow": "Involvement",
+        "catalogTitle": "Student Organizations & Clubs",
+        "catalogLede": "Student groups and technical societies that shape my campus experience and peer collaboration."
+      }
+    },
+    {
+      "id": "f25957b1-eea8-4dd8-a08c-39b5377fc523",
+      "_v": 1,
+      "pageKey": "notes",
+      "fields": {
+        "heroEyebrow": "Notebook · Reading Notes",
+        "heroTitle": "Reading Notes &\nStudy ==Shelf==",
+        "heroLede": "Books and papers I'm working through alongside my builds — systems programming in C++ and the foundations of AI engineering. For the dated milestone log, see the [Journey](journey.html) page.",
+        "shelfEyebrow": "01 · Reading Shelf",
+        "shelfTitle": "Seminal Literature & Papers",
+        "shelfLede": "Essential books and research papers I am studying across software engineering, systems design, and artificial intelligence.",
+        "timelineEyebrow": "02 · Full Timeline",
+        "timelineTitle": "Looking For The Milestone Log?",
+        "timelineLede": "The dated, chronological record of builds and academic milestones now lives on its own page."
+      }
+    },
+    {
+      "id": "56f22ed8-ef77-4864-9e2e-145da82e4d0b",
+      "_v": 1,
+      "pageKey": "contact",
+      "fields": {
+        "heroEyebrow": "Record No. 008 · Contact",
+        "heroTitle": "Let's\n==Connect==\nDirectly",
+        "heroLede": "I'm open to internships, research opportunities, engineering collaborations and hackathons. Email is the fastest way to reach me.",
+        "status": "Open to internships & research",
+        "channelsEyebrow": "Channels",
+        "channelsTitle": "Direct Links",
+        "messageEyebrow": "Message",
+        "messageTitle": "Send a Message"
+      }
+    }
   ]
 }
